@@ -1,0 +1,57 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: black;
+    color: #00ff00;
+    font-family: "Courier New", monospace;
+    overflow: hidden;
+}
+
+.container {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    margin-top: 15%;
+}
+
+.subtitle {
+    opacity: 0.7;
+    margin-bottom: 20px;
+}
+
+button {
+    background: black;
+    border: 1px solid #00ff00;
+    color: #00ff00;
+    padding: 10px 20px;
+    cursor: pointer;
+    font-family: inherit;
+}
+
+button:hover {
+    background: #00ff00;
+    color: black;
+}
+
+#terminal {
+    margin-top: 30px;
+    font-size: 14px;
+    height: 200px;
+    overflow-y: auto;
+    text-align: left;
+    padding: 10px;
+}
+
+/* Glitch Effect */
+.glitch {
+    font-size: 50px;
+    position: relative;
+    color: #00ff00;
+    animation: flicker 1.5s infinite;
+}
+
+@keyframes flicker {
+    0% { opacity: 0.8; }
+    50% { opacity: 1; }
+    100% { opacity: 0.8; }
+}
